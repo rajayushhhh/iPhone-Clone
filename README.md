@@ -3,6 +3,7 @@
 A simple clone of the iPhone calculator built with **HTML, CSS, and JavaScript**.  
 This project is beginner-friendly and showcases basic web development skills.
 
+🌐 **Live Demo:** [Click here to view the live site](https://rajayushhhh.github.io/iPhone-Clone/)
 ---
 
 ## **Features**
